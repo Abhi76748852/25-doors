@@ -6,7 +6,8 @@ const path = require("path");
 const app = express();
 const server = http.createServer(app);
 const io = new Server(server);
-app.use(express.static(path.join(__dirname, "public")));
+app.get("/", (req, res) => res.sendFile(path.join(__dirname, "index.html")));
+app.get(["/game.js", "/style.css", "/rounds.json"], (req, res) => res.sendFile(path.join(__dirname, req.path.slice(1))));
 
 const rooms = new Map();
 const makeCode = () => String(Math.floor(100000 + Math.random()*900000));
