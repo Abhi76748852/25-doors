@@ -1,0 +1,127 @@
+[
+  {
+    "title": "The Forgotten Entrance",
+    "objective": "Find the hidden entry key",
+    "brief": "Inspect the rusted sign and floor tiles. One player gets the symbol order; the other gets the number key."
+  },
+  {
+    "title": "The Symbol Room",
+    "objective": "Decode four symbols",
+    "brief": "Compare the wall symbols with the torn notebook. The notebook's clue is private to the other player."
+  },
+  {
+    "title": "The Dark Chamber",
+    "objective": "Restore the light",
+    "brief": "One player follows the flashlight beam while the other reads the fuse instructions."
+  },
+  {
+    "title": "The Broken Clock",
+    "objective": "Set the clock correctly",
+    "brief": "Find the stopped time and the direction clue; combine them to set the hands."
+  },
+  {
+    "title": "The Secret Library",
+    "objective": "Find the book code",
+    "brief": "Search for the marked titles and arrange their shelf numbers."
+  },
+  {
+    "title": "The Prison Cell",
+    "objective": "Release both locks together",
+    "brief": "Two switches must be held in sequence. Coordinate before activating."
+  },
+  {
+    "title": "The Mirror Room",
+    "objective": "Read the reversed message",
+    "brief": "Use the mirror clue and the reversed inscription to reveal the passphrase."
+  },
+  {
+    "title": "The Laboratory",
+    "objective": "Identify the correct sequence",
+    "brief": "Match the labelled samples to the observation notes. Avoid the decoy labels."
+  },
+  {
+    "title": "The Electric Room",
+    "objective": "Complete the circuit",
+    "brief": "Trace the safe path from the power source to the door terminal."
+  },
+  {
+    "title": "The Security Room",
+    "objective": "Break the camera code",
+    "brief": "Combine the camera timestamps with the keypad pattern."
+  },
+  {
+    "title": "The Haunted Hallway",
+    "objective": "Find the safe route",
+    "brief": "Follow the audio pattern and floor markings. Some markings are false."
+  },
+  {
+    "title": "The Underground Tunnel",
+    "objective": "Navigate the maze",
+    "brief": "Each player sees a different half of the route map. Describe turns carefully."
+  },
+  {
+    "title": "The Frozen Room",
+    "objective": "Thaw the mechanism",
+    "brief": "Solve the temperature order and activate the valves in the correct sequence."
+  },
+  {
+    "title": "The Music Room",
+    "objective": "Repeat the melody",
+    "brief": "One player reads the note sequence; the other operates the keys."
+  },
+  {
+    "title": "The Surveillance Room",
+    "objective": "Spot the anomaly",
+    "brief": "Compare two camera feeds and identify what changed."
+  },
+  {
+    "title": "The Ancient Temple",
+    "objective": "Activate the symbols",
+    "brief": "Translate the inscription and press the matching floor symbols."
+  },
+  {
+    "title": "The Invisible Room",
+    "objective": "Reveal hidden writing",
+    "brief": "Find the UV lamp and use the revealed message with the other player's clue."
+  },
+  {
+    "title": "The Memory Chamber",
+    "objective": "Rebuild the pattern",
+    "brief": "Memorize a short pattern, then communicate it to your partner."
+  },
+  {
+    "title": "The Trap Room",
+    "objective": "Cross safely",
+    "brief": "One player watches the trap cycle while the other moves through safe intervals."
+  },
+  {
+    "title": "The Password Vault",
+    "objective": "Use earlier discoveries",
+    "brief": "Revisit your clue notebook and combine the important codes from previous rooms."
+  },
+  {
+    "title": "The Secret Laboratory",
+    "objective": "Stabilize the experiment",
+    "brief": "Complete three linked steps in the right order; a wrong order resets the sequence."
+  },
+  {
+    "title": "The Control Center",
+    "objective": "Restore facility power",
+    "brief": "Coordinate the two control panels and match the power routing diagram."
+  },
+  {
+    "title": "The Deception Room",
+    "objective": "Identify the false clue",
+    "brief": "Cross-check statements from both players; one clue is deliberately misleading."
+  },
+  {
+    "title": "The Final Maze",
+    "objective": "Find the exit route",
+    "brief": "Combine the route fragments, symbols, and timing clue collected so far."
+  },
+  {
+    "title": "The Ultimate Escape",
+    "objective": "Open the final gate",
+    "brief": "Use the final sequence built from your discoveries. Escape together."
+  }
+]

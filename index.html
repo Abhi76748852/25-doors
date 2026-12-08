@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The 25 Locks — Escape Together</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="ambient"></div><main class="shell">
+<header><div class="brand"><span class="sigil">✦</span><div><h1>THE 25 LOCKS</h1><p>ESCAPE TOGETHER · CO-OP MYSTERY</p></div></div><div id="connection" class="pill">● NOT CONNECTED</div></header>
+<section id="entry" class="entry panel">
+<div class="eyebrow">TWO MINDS. ONE WAY OUT.</div><h2>Some doors can only<br><em>be opened together.</em></h2>
+<p class="muted">Create a private room or join your partner with a six-digit code.</p>
+<label>Your player name<input id="playerName" maxlength="20" placeholder="Enter your name"></label>
+<div class="entry-actions"><button id="createBtn" class="primary">CREATE ROOM</button><div class="join"><input id="roomCode" maxlength="6" inputmode="numeric" placeholder="ROOM CODE"><button id="joinBtn">JOIN</button></div></div>
+<p id="entryError" class="error"></p></section>
+<section id="game" class="hidden">
+<div class="topline"><div><span class="eyebrow">PRIVATE SESSION</span><h2>Room <b id="codeLabel">------</b> <button id="copyCode" class="tiny">COPY CODE</button></h2></div><div class="round-counter"><span id="roundNo">01</span><small>/ 25 ROUNDS</small></div></div>
+<div class="players panel"><div class="player"><span class="avatar">P1</span><div><b id="p1name">Waiting…</b><small>PLAYER ONE</small></div><i id="p1status">●</i></div><div class="versus">CO-OP</div><div class="player"><span class="avatar alt">P2</span><div><b id="p2name">Waiting…</b><small>PLAYER TWO</small></div><i id="p2status">●</i></div></div>
+<div id="waiting" class="panel waiting"><h3>Waiting for your partner</h3><p>Share the room code. The challenge starts when both players are connected.</p><button id="startBtn" class="primary" disabled>START THE ESCAPE</button></div>
+<div id="playArea" class="hidden">
+<div class="room panel"><div class="room-head"><div><span class="eyebrow">CURRENT LOCATION</span><h2 id="roomTitle">The Forgotten Entrance</h2></div><span class="lock">▣ LOCKED</span></div>
+<div class="scene"><div class="door"><div class="door-symbol">✧</div><div class="door-label">EXIT SEALED</div></div><div class="scene-note">INVESTIGATE THE ENVIRONMENT<br><span>Every detail may matter.</span></div></div>
+<h3 id="objective"></h3><p id="brief" class="muted"></p>
+<div class="clues"><button class="clue" data-clue="Inspect the scratched metal plate. It may contain a hidden sequence.">▧ Inspect metal plate</button><button class="clue" data-clue="Search beneath the loose floor tile. Something was hidden there.">⌕ Search floor</button><button class="clue" data-clue="Examine the strange markings beside the locked door.">⌗ Examine markings</button><button class="clue" data-clue="Listen carefully: a repeating three-part sound comes from behind the wall.">♫ Listen to wall</button></div>
+<div class="solve"><label for="answer">TEAM SOLUTION / PASSWORD</label><div><input id="answer" placeholder="Discuss clues and enter your answer"><button id="submitAnswer" class="primary">SUBMIT</button></div><small>Prototype puzzle validation: the room host can advance after the team agrees on a solution.</small><button id="advanceBtn" class="advance">WE SOLVED IT — UNLOCK NEXT ROOM →</button></div>
+</div>
+<div class="lower"><section class="panel"><div class="section-head"><h3>Shared clue notebook</h3><span>LIVE</span></div><div id="discoveries" class="feed"><p class="muted">Your discoveries will appear here.</p></div></section>
+<section class="panel"><div class="section-head"><h3>Activity & chat</h3><span>LIVE</span></div><div id="activity" class="feed"></div><div id="chatLog" class="chatlog"></div><div class="chatbox"><input id="chatInput" placeholder="Message your partner…"><button id="sendChat">SEND</button></div></section></div>
+</div></section>
+<footer>COOPERATE · OBSERVE · COMMUNICATE · ESCAPE</footer></main>
+<script src="/socket.io/socket.io.js"></script><script src="game.js"></script></body></html>
